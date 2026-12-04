@@ -1,0 +1,20 @@
+{
+  "name": "arxiv",
+  "package": "arxiv",
+  "version": "1.0.0",
+  "title": "مكتبة arxiv — مكتبة arxiv للغة APL للغة APL",
+  "description": "مكتبة arxiv للغة APL. كلمات عربية للغة APL تلف حزمة arxiv.",
+  "entry": "arxiv_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "arxiv"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "arxiv"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-arxiv"
+}
